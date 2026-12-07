@@ -2,10 +2,6 @@
 
 [![GitHub Followers](https://www.shieldcn.dev/github/followers/fatuousnerd.svg?variant=secondary&size=xs)](https://github.com/fatuousnerd?tab=followers) [![GitHub Stars](https://www.shieldcn.dev/github/user-stars/fatuousnerd.svg?variant=secondary&size=xs)](https://github.com/fatuousnerd?tab=repositories)
 
-[![X Follow](https://www.shieldcn.dev/x/follow/fatu0usnerd.svg?variant=branded&size=xs)](https://x.com/fatu0usnerd) [![Instagram](https://www.shieldcn.dev/badge/Instagram-Instagram-E4405F.svg?logo=instagram&variant=branded&size=xs)](https://instagram.com/fatuousnerd)
-
----
-
 ```javascript
 const fatuousnerd = {
   about: {
